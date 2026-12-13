@@ -171,6 +171,8 @@ function initData() {
 // Highcharts
 function initChart() {
   Highcharts.setOptions({
+    palette: { colorScheme: 'light' },
+    credits: { enabled: false },
     colors: ['#A78067', '#E2E2E2', '#ADA3A3', '#DDB9A1', '#6DAE47']
   });
 }

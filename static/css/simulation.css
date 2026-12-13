@@ -194,6 +194,7 @@ hr {
 }
 
 .accordion {
+    isolation: isolate;
     --bs-accordion-active-color: #222;
     --bs-accordion-btn-focus-border-color: none;
     --bs-accordion-btn-focus-box-shadow: none;

@@ -16,3 +16,13 @@
 #surveyContainer {
     margin-top: 120px;
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-dark {
+    position: static;
+    margin-top: auto;
+}
